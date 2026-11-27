@@ -1,0 +1,20 @@
+LILA Y EL HUERTO DE LAS SUMAS · 5 MUNDOS
+Juego para niños de 4 a 6 años: contar, sumar y restar con una historia en 5 mundos de 5 niveles.
+
+ARCHIVOS (todos deben ir en la misma carpeta)
+- index.html               -> el juego completo (voces, música, dibujos y fuente van dentro)
+- frutinovela_w1.mp4 ... w5 -> frutinovela de cada mundo (se ve al entrar por primera vez y desde el mapa)
+- frutinovela_final.mp4    -> gran final (al terminar el Mundo 5)
+
+JUGAR SIN INTERNET
+Abre index.html con doble clic (Chrome, Edge o Firefox).
+
+SUBIR A INTERNET (GitHub Pages, gratis)
+1. En tu repositorio (o uno nuevo, Public): "Add file" -> "Upload files".
+2. Arrastra index.html y los 6 videos -> Commit changes. (Cada video pesa menos de 25 MB.)
+3. Settings -> Pages -> Deploy from a branch -> main / (root) -> Save.
+4. En 1-2 minutos: https://USUARIO.github.io/NOMBRE-DEL-REPO/
+
+PANTALLA
+Se acomoda solo a celular vertical, celular horizontal y computadora.
+Se puede forzar en Opciones (engrane) -> Modo de pantalla. Ahí también está la guía para maestros y "Borrar progreso".
